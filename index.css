@@ -1,0 +1,23 @@
+body {
+  background: linear-gradient(135deg, #d4fc79, #96e6a1);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.container {
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+  background-color: rgba(255, 255, 255, 0.95); /* Slightly transparent white */
+}
+
+ul li.income {
+  border-left: 5px solid green;
+  background-color: #e9fbe9;
+  font-weight: bold;
+}
+
+ul li.expense {
+  border-left: 5px solid red;
+  background-color: #fdeaea;
+  font-weight: bold;
+}
